@@ -1,0 +1,3 @@
+Model,Entity Precision ↑,Hallucination Rate ↓
+LED,0.351988,0.643012
+LED + TSC-MDES (Ours),0.392151,0.602849
